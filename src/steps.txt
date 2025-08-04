@@ -1,0 +1,25 @@
+✅ Plan de trabajo para hoy
+
+🕐 Paso 1: Estructura HTML (15-30 min)
+    Crea un archivo básico con:
+    🔸Contenedor principal
+    🔸Espacio para la pregunta
+    🔸Opciones (pueden generarse desde JS)
+    🔸Botón de "Siguiente" o "Enviar"
+
+🕐 Paso 2: Carga dinámica de preguntas desde JS (30-45 min)
+    🔸Usa un array de preguntas (como el que te mostré)
+    🔸Muestra una pregunta a la vez en el DOM
+
+🕐 Paso 3: Validación de respuestas (30 min)
+    🔸Detecta la opción seleccionada
+    🔸Compara con la correcta
+    🔸Aumenta el puntaje si acierta
+
+🕐 Paso 4: Navegación (30 min)
+    🔸Muestra la siguiente pregunta
+    🔸Al finalizar, muestra el puntaje final
+
+🕐 Paso 5: Estética básica y repaso (1 hora)
+    🔸Mejora el diseño (opcional pero motiva)
+    🔸Revisa errores o cosas que quieras mejorar
